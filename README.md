@@ -1,12 +1,12 @@
-# OpenStreetMap-3D-Driver-Preview
+# OSM DRIVER UPDATE
 
-# THIS PROJECT IS IN VERY EARLY ACCESS!
+# This Is No Longer In Early Access We Are Now In Beta!
 
-This Is A Project Made By Me And Claude AI
-This Is Still In Development So Expect Major Bugs And More.
+The Lighting Has Been Upgraded A Lot.
+And About 15 Changes Have Been Made.
 
-This Uses OpenStreetMap 2D Data Then The HTML File Remakes What The 2D Map Sees From Where Your Driving And Remakes A Huge Chunk And Makes It 3D 
-We Only Have One Car Which Is Porsche 911
+Go On To nova.cs on tiktok for more info!
 
-(Crash Physics Soon) Maybe Unity Port!.
+# nova.cs is me!
 
+this is my only official github account!
